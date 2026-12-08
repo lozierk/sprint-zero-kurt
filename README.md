@@ -1,3 +1,5 @@
+> **Credits.** This repo starts from [matteopilotto/sprint-zero](https://github.com/matteopilotto/sprint-zero/tree/refinement-workflow) (branch `refinement-workflow`), which adds `/sprint-zero-refine` and the Looky example (`examples/loom-clone/`) to the FDE Bootcamp Sprint Zero kit by Yousuf Alvi (MIT). My own build is added on top.
+
 <div align="center">
 
 # 🚀 Sprint Zero
